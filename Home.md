@@ -14,5 +14,5 @@ Welcome to the 24-25.FR.S.S4_DnD wiki!
 * liste
 * liste
 
-1 liste
-2 liste
+1. liste
+2. liste
